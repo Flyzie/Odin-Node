@@ -4,11 +4,11 @@ const app = express();
 
 const PORT = 3000;
 
-// Middleware
+
 app.use(express.urlencoded({ extended: true }));
 app.use(express.json());
 
-// Routes
+
 app.use("/", messageRoutes);
 
 app.listen(PORT, (error) => {
